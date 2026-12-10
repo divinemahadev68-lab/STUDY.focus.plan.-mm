@@ -1,0 +1,6 @@
+{
+  "name": "Focus Study Plan",
+  "description": "Ultimate professional study planner, productivity hub, calculator, financial ledger, and educational toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
